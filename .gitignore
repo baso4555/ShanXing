@@ -1,0 +1,9 @@
+build/
+__pycache__/
+.venv/
+*.gpx
+*.npy
+*.npz
+*.avi
+*.AVI
+.env*
